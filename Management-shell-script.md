@@ -1,5 +1,3 @@
-# Management script
-
 Here's a shell script to manage the server with docker:
 
 ```sh
