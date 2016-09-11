@@ -3,9 +3,9 @@ Here's a shell script to manage the server with docker:
 ```sh
 #! /bin/bash
 
-localDir=~/teewords-server
+localDir=~/teeworlds-server
 containerName='teeworlds-server'
-image='korriganmaster/rasp-teeworlds-server'
+image='korriganmaster/teeworlds-server'
 
 function help() {
 	echo 'teeworlds-server accepts the folowing arguments:'
