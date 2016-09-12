@@ -8,7 +8,7 @@ containerName='teeworlds-server'
 image='korriganmaster/teeworlds-server'
 
 function help() {
-	echo 'teeworlds-server accepts the folowing arguments:'
+	echo 'This script accepts the folowing arguments:'
 	echo "	start		: Start the server container and install the docker image if needed."
 	echo "	stop		: Stop the server container."
 	echo "	uninstall	: Uninstall the docker image and delete the server directory on the local system."
